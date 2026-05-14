@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSUN Map Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div id="container">
+        <div id="sidebar">
+            <h1>CSUNGUESSR</h1>
+            <h2>double click on the map:</h2>
+            <div id="quiz-ui">
+                <p id="question-text">Loading quiz...</p>
+                <div id="feedback-log"></div>
+                <h1 id="final-score"></h1>
+                <button id="reset-btn" style="display:none;">Play Again</button>
+                <ul id="score-list"></ul>
+            </div>
+        </div>
+        <div id="map"></div>
+    </div>
+
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBek8BUfXn4xwGFICignQJTcbpLiJv1FY0&callback=initMap" async defer></script>
+    <script src="script.js"></script>
+</body>
+</html>
